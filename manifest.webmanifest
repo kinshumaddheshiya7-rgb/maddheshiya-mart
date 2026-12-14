@@ -1,0 +1,17 @@
+{
+  "name": "Maddheshiya Mart",
+  "short_name": "Maddheshiya",
+  "description": "Wholesale, retail and grocery delivery",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f7f5",
+  "theme_color": "#14532d",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
